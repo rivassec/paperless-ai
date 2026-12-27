@@ -12,3 +12,4 @@ tqdm>=4.65.0
 pydantic>=1.10.7
 setuptools>=78.1.1
 msgpack>=1.2.1
+transformers>=5.25.0
